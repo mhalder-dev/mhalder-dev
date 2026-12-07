@@ -1,20 +1,13 @@
-<div align="center">
+<h1 align="center">Mithun Halder</h1>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=32&amp;duration=2600&amp;pause=1100&amp;color=3FB950&amp;center=true&amp;vCenter=true&amp;width=640&amp;lines=Mithun+Halder;Backend+Engineer+%40+Akij+iBOS;.NET+%B7+REST+%B7+gRPC+%B7+SOAP;Machine-learning+Researcher" alt="Mithun Halder — Backend Engineer and Machine-learning Researcher" />
+<p align="center">
+  <samp>Backend Engineer · Machine-learning Researcher</samp><br/>
+  <sub><samp>Dhaka, Bangladesh</samp></sub>
+</p>
 
-  <br/>
-
-  <samp>Dhaka, Bangladesh</samp>
-
-  <br/>
-  <br/>
-
-  <a href="https://mhalder-dev.github.io"><img src="https://api.iconify.design/ph/globe-simple.svg?color=%233fb950" height="22" title="Portfolio" alt="Portfolio" /></a>&nbsp;&nbsp;
-  <a href="https://linkedin.com/in/mhalder007"><img src="https://api.iconify.design/ri/linkedin-fill.svg?color=%233fb950" height="22" title="LinkedIn" alt="LinkedIn" /></a>&nbsp;&nbsp;
-  <a href="https://scholar.google.com/citations?user=lJZWnVsAAAAJ&hl=en"><img src="https://api.iconify.design/simple-icons/googlescholar.svg?color=%233fb950" height="22" title="Google Scholar" alt="Google Scholar" /></a>&nbsp;&nbsp;
-  <a href="mailto:mithunhalder397@gmail.com"><img src="https://api.iconify.design/ph/envelope-simple.svg?color=%233fb950" height="22" title="Email" alt="Email" /></a>
-
-</div>
+<p align="center">
+  <samp><a href="https://mhalder-dev.github.io">PORTFOLIO</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://linkedin.com/in/mhalder007">LINKEDIN</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://scholar.google.com/citations?user=lJZWnVsAAAAJ&hl=en">SCHOLAR</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:mithunhalder397@gmail.com">EMAIL</a></samp>
+</p>
 
 ---
 
