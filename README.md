@@ -1,58 +1,36 @@
-<h1 align="center">Mithun Halder</h1>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Mithun, written in contribution squares" width="100%"></picture>
 
-<p align="center">
-  <samp>Backend Engineer · Machine-learning Researcher</samp><br/>
-  <sub><samp>Dhaka, Bangladesh</samp></sub>
-</p>
+# Hi, I'm Mithun 👋
 
-<p align="center">
-  <samp><a href="https://mhalder-dev.github.io">PORTFOLIO</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://linkedin.com/in/mhalder007">LINKEDIN</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://scholar.google.com/citations?user=lJZWnVsAAAAJ&hl=en">SCHOLAR</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:mithunhalder397@gmail.com">EMAIL</a></samp>
-</p>
+Backend engineer and machine-learning researcher in Dhaka, Bangladesh.
 
----
+- [x] Teach programming to a room full of students
+- [x] Get airline systems that speak REST, gRPC and SOAP to share one API
+- [x] Build a flight reservation system, cancellations and refunds included
+- [ ] Do a PhD in machine learning
+- [ ] Build something with you
 
-```text
-$ whoami
-  Mithun Halder — backend engineer @ Akij iBOS (Travilo)
+<a href="https://mhalder-dev.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-website-dark.svg"><img src="assets/link-website-light.svg" alt="Website" width="204"></picture></a> <a href="https://linkedin.com/in/mhalder007"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" alt="LinkedIn" width="204"></picture></a> <a href="https://scholar.google.com/citations?user=lJZWnVsAAAAJ&amp;hl=en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-scholar-dark.svg"><img src="assets/link-scholar-light.svg" alt="Scholar" width="204"></picture></a> <a href="mailto:mithunhalder397@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" alt="Email" width="204"></picture></a>
 
-$ integrations
-  Amadeus · Sabre · AirArabia · AirBlue · Tripjack · Travelport
+### My toolbox
 
-$ research
-  deep learning — 4 peer-reviewed papers (MDPI · Springer · IEEE)
+<table>
+<tr>
+<td align="center" width="170"><br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-csharp-dark.svg"><img src="assets/logo-csharp-light.svg" alt="C# logo" width="40"></picture><br><br><sub>C#</sub></td>
+<td align="center" width="170"><br><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/dotnet/e6edf3"><img src="https://cdn.simpleicons.org/dotnet/24292f" alt=".NET logo" width="40"></picture><br><br><sub>.NET</sub></td>
+<td align="center" width="170"><br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-sql-dark.svg"><img src="assets/logo-sql-light.svg" alt="Database icon" width="40"></picture><br><br><sub>SQL Server</sub></td>
+<td align="center" width="170"><br><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/rider/e6edf3"><img src="https://cdn.simpleicons.org/rider/24292f" alt="Rider logo" width="40"></picture><br><br><sub>Rider</sub></td>
+<td align="center" width="170"><br><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/git/e6edf3"><img src="https://cdn.simpleicons.org/git/24292f" alt="Git logo" width="40"></picture><br><br><sub>Git</sub></td>
+</tr>
+<tr>
+<td align="center" width="170"><br><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/docker/e6edf3"><img src="https://cdn.simpleicons.org/docker/24292f" alt="Docker logo" width="40"></picture><br><br><sub>Docker</sub></td>
+<td align="center" width="170"><br><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/kubernetes/e6edf3"><img src="https://cdn.simpleicons.org/kubernetes/24292f" alt="Kubernetes logo" width="40"></picture><br><br><sub>Kubernetes</sub></td>
+<td align="center" width="170"><br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-azure-dark.svg"><img src="assets/logo-azure-light.svg" alt="Azure logo" width="40"></picture><br><br><sub>Azure</sub></td>
+<td align="center" width="170"><br><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/python/e6edf3"><img src="https://cdn.simpleicons.org/python/24292f" alt="Python logo" width="40"></picture><br><br><sub>Python</sub></td>
+<td align="center" width="170"><br><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/pytorch/e6edf3"><img src="https://cdn.simpleicons.org/pytorch/24292f" alt="PyTorch logo" width="40"></picture><br><br><sub>PyTorch</sub></td>
+</tr>
+</table>
 
-$ education
-  ex-lecturer @ United International University · B.Sc. CSE · 3.92 / 4.00
-```
+### My year in code
 
----
-
-<h3 align="center"><samp>// tech</samp></h3>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?theme=dark&amp;perline=12&amp;i=cs%2Cjava%2Cpython%2Cjs%2Cts%2Cphp%2Chtml%2Ccss%2Cdotnet%2Cpytorch%2Copencv%2Cmysql%2Cmongodb%2Cazure%2Caws%2Cgcp%2Cdocker%2Ckubernetes%2Cgit%2Cgithub%2Cvisualstudio%2Cvscode%2Cpostman%2Clinux" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?theme=light&amp;perline=12&amp;i=cs%2Cjava%2Cpython%2Cjs%2Cts%2Cphp%2Chtml%2Ccss%2Cdotnet%2Cpytorch%2Copencv%2Cmysql%2Cmongodb%2Cazure%2Caws%2Cgcp%2Cdocker%2Ckubernetes%2Cgit%2Cgithub%2Cvisualstudio%2Cvscode%2Cpostman%2Clinux" />
-    <img src="https://skillicons.dev/icons?theme=dark&amp;perline=12&amp;i=cs%2Cjava%2Cpython%2Cjs%2Cts%2Cphp%2Chtml%2Ccss%2Cdotnet%2Cpytorch%2Copencv%2Cmysql%2Cmongodb%2Cazure%2Caws%2Cgcp%2Cdocker%2Ckubernetes%2Cgit%2Cgithub%2Cvisualstudio%2Cvscode%2Cpostman%2Clinux" alt="Tools and frameworks: C#, Java, Python, JavaScript, TypeScript, PHP, HTML, CSS, .NET, PyTorch, OpenCV, MySQL, MongoDB, Azure, AWS, GCP, Docker, Kubernetes, Git, GitHub, Visual Studio, VS Code, Postman, Linux" />
-  </picture>
-  <br/>
-  <sub><samp>SQL Server · ASP.NET Core · WSO2 · SOAP</samp></sub>
-</div>
-
----
-
-<h3 align="center"><samp>// stats</samp></h3>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=mhalder-dev&amp;theme=dark&amp;hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=mhalder-dev&amp;theme=default&amp;hide_border=true" />
-    <img src="https://streak-stats.demolab.com/?user=mhalder-dev&amp;theme=dark&amp;hide_border=true" alt="GitHub streak — total contributions, current streak and longest streak" />
-  </picture>
-</div>
-
----
-
-<div align="center">
-  <sub><samp>open to backend roles · research collaboration · PhD &amp; lecturer positions</samp></sub>
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mhalder-dev/mhalder-dev/skyline/skyline-dark.svg"><img src="https://raw.githubusercontent.com/mhalder-dev/mhalder-dev/skyline/skyline-light.svg" alt="My GitHub contributions over the last year as a city skyline, one building per week" width="100%"></picture>
